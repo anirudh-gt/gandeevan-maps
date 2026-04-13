@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background: #111; /* Darker background while loading */
+}
+
+/* Customizing Leaflet Popups */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.leaflet-popup-tip-container {
+  display: none; /* Hide the little triangle for a cleaner look */
+}
+
+.custom-popup .leaflet-popup-content {
+  margin: 0 !important;
+}
